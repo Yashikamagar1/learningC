@@ -12,5 +12,6 @@ int main()
         sum = sum + num[i];
     }
     printf("%d",sum);
+
     return 0;
 }
