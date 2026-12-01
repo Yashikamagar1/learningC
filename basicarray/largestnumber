@@ -1,0 +1,14 @@
+//WAP to find largest number using array.
+#include<stdio.h>
+int main()
+{
+    int nums[]={5,2,4,6,8};
+    int i,largest=nums[0];
+    for(int i=0;i<5;i++)
+    {
+        if(nums[i]>largest)
+          largest=nums[i];
+    }
+    printf("largest number =%d",largest);
+    return 0;
+}
