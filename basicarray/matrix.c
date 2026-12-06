@@ -1,4 +1,7 @@
-//WAP to add the matrix and input value from the user.
+/*
+WAP to add the matrix and input value from the user.
+ -using multi-dimensional array.
+ */
 #include<stdio.h>
 
 int main()
